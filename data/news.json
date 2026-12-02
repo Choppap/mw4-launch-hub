@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "scraped-debb52fa",
+      "title": "Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded",
+      "summary": "The post Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded appeared first on XBOX Wire.",
+      "imageUrl": "assets/images/mw4_placeholder_1.png",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/01/call-of-duty-modern-warfare-4-and-call-of-duty-warzone-season-1-reloaded/",
+      "source": {
+        "name": "Xbox Wire",
+        "credibility": "official"
+      },
+      "publishedAt": "Tue, 01 Dec 2026 18:30:00 +0000",
+      "classification": "rumour",
+      "confidence": "medium",
+      "pinned": false,
+      "featured": false,
+      "confirmed": false,
+      "debunked": false
+    },
+    {
+      "id": "scraped-26a36c51",
+      "title": " Modern Warfare 4 DMZ is getting a much-requested PvE mode ",
+      "summary": "All those players crying out for a PvE mode in Call of Duty: Modern Warfare 4 DMZ are getting their wish, and they're getting it soon.",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/JJY62HALCFfCzXhqfbDswW-1920-80.png",
+      "sourceUrl": "https://www.windowscentral.com/gaming/call-of-duty/call-of-duty-modern-warfare-dmz-4-is-getting-a-pve-only-mode-and-sooner-than-you-think",
+      "source": {
+        "name": "Windows Central",
+        "credibility": "trusted"
+      },
+      "publishedAt": "Tue, 01 Dec 2026 18:00:32 +0000",
+      "classification": "rumour",
+      "confidence": "medium",
+      "pinned": false,
+      "featured": false,
+      "confirmed": false,
+      "debunked": false
+    },
+    {
       "id": "scraped-304f0e25",
       "title": "RayNeo's Black Friday Sale Includes Discounts on AR Glasses, Plus a New Release of GT Max Call of Duty: Modern Warfare 4 Limited Edition AR Glasses",
       "summary": "Save $94 on RayNeo GT Max AR Glasses and more.",
@@ -857,42 +893,6 @@
         "credibility": "trusted"
       },
       "publishedAt": "Tue, 20 Oct 2026 01:24:23 +0000",
-      "classification": "rumour",
-      "confidence": "medium",
-      "pinned": false,
-      "featured": false,
-      "confirmed": false,
-      "debunked": false
-    },
-    {
-      "id": "scraped-851fba11",
-      "title": "You Don\u2019t Need An Expensive Console Or High-End PC To Play Call Of Duty: Modern Warfare 4",
-      "summary": "Call of Duty: Modern Warfare 4 releases this week, and with gaming consoles and capable PC rigs now more expensive than ever, you might be wondering if there is another way to play. \n\n\n\nThankfully, there is, but there are a few things you need to kno...",
-      "imageUrl": "https://www.gamespot.com/wp-content/uploads/2026/10/COD1.jpg?w=300",
-      "sourceUrl": "https://www.gamespot.com/articles/you-dont-need-an-expensive-console-or-high-end-pc-to-play-call-of-duty-modern-warfare-4/",
-      "source": {
-        "name": "GameSpot",
-        "credibility": "trusted"
-      },
-      "publishedAt": "Mon, 19 Oct 2026 19:11:06 +0000",
-      "classification": "rumour",
-      "confidence": "medium",
-      "pinned": false,
-      "featured": false,
-      "confirmed": false,
-      "debunked": false
-    },
-    {
-      "id": "scraped-68b79ed4",
-      "title": " One of Modern Warfare 4's most degenerate challenges has already been beaten ",
-      "summary": "There's no way that people who have already finished the Modern Warfare 4 campaign on YOLO difficulty have slept since early access began. But those people are out there.",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/9oa4zo9m8EbzRjQV9nGajk-1920-80.jpg",
-      "sourceUrl": "https://www.windowscentral.com/gaming/call-of-duty/modern-warfare-4s-most-degenerate-challenge-so-far-has-already-been-completed-and-heres-what-you-get",
-      "source": {
-        "name": "Windows Central",
-        "credibility": "trusted"
-      },
-      "publishedAt": "Mon, 19 Oct 2026 20:36:55 +0000",
       "classification": "rumour",
       "confidence": "medium",
       "pinned": false,
