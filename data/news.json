@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "scraped-135d3517",
+      "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
+      "summary": "Call of Duty: Modern Warfare 4 developer Infinity Ward almost decided against including Shipment, one of the franchise's most infamous maps.",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/10/21/codwf4dmz-blogroll-1792622752717.jpg",
+      "sourceUrl": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
+      "source": {
+        "name": "IGN",
+        "credibility": "trusted"
+      },
+      "publishedAt": "Tue, 15 Dec 2026 00:43:38 +0000",
+      "classification": "rumour",
+      "confidence": "medium",
+      "pinned": false,
+      "featured": false,
+      "confirmed": false,
+      "debunked": false
+    },
+    {
       "id": "scraped-debb52fa",
       "title": "Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded",
       "summary": "The post Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded appeared first on XBOX Wire.",
@@ -875,24 +893,6 @@
         "credibility": "trusted"
       },
       "publishedAt": "Tue, 20 Oct 2026 14:47:59 +0000",
-      "classification": "rumour",
-      "confidence": "medium",
-      "pinned": false,
-      "featured": false,
-      "confirmed": false,
-      "debunked": false
-    },
-    {
-      "id": "scraped-c871ed21",
-      "title": "Call of Duty: Modern Warfare 4 Pop-Up: The DMZ Has Never Been This Much Fun",
-      "summary": "Call of Duty: Modern Warfare 4 Pop-Up: The DMZ Has Never Been This Much Fun",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/10/20/r6jr0379-1792459498578.jpeg",
-      "sourceUrl": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-pop-up-the-dmz-has-never-been-this-much-fun",
-      "source": {
-        "name": "IGN",
-        "credibility": "trusted"
-      },
-      "publishedAt": "Tue, 20 Oct 2026 01:24:23 +0000",
       "classification": "rumour",
       "confidence": "medium",
       "pinned": false,
