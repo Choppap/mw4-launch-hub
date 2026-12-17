@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "scraped-168119e0",
+      "title": "Free Play Days \u2013 Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
+      "summary": "Gear up for a massive weekend with Free Play Days! NBA 2K27 Standard Edition, Palworld, ARK: Survival Ascended, SLEEP AWAKE, Wildgate, Stellaris: Console Edition, and Thomas &#38; Friends: Wonders of Sodor are available from Thursday, December 17 thr...",
+      "imageUrl": "assets/images/mw4_placeholder_1.png",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
+      "source": {
+        "name": "Xbox Wire",
+        "credibility": "official"
+      },
+      "publishedAt": "Thu, 17 Dec 2026 16:00:00 +0000",
+      "classification": "rumour",
+      "confidence": "medium",
+      "pinned": false,
+      "featured": false,
+      "confirmed": false,
+      "debunked": false
+    },
+    {
+      "id": "scraped-20a447d3",
+      "title": " COD: MW4's free trial, Palworld, and more titles join this week's Xbox Free Play Days batch ",
+      "summary": "Microsoft has announced 13 Xbox titles to be playable for free from December 17 to 20 for Xbox Game Pass users. These games include titles like Call of Duty: Modern Warfare's free trial, Palworld, and WWE 2K26, to name a few.",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/tnx8TNgZ2VT6C8SiWsVKei-1920-80.jpg",
+      "sourceUrl": "https://www.windowscentral.com/gaming/xbox/xbox-free-play-days-has-acquired-some-major-hits-this-week-including-call-of-duty-modern-warfare-4s-free-trial-palworld-and-wwe-2k26",
+      "source": {
+        "name": "Windows Central",
+        "credibility": "trusted"
+      },
+      "publishedAt": "Thu, 17 Dec 2026 18:34:09 +0000",
+      "classification": "rumour",
+      "confidence": "medium",
+      "pinned": false,
+      "featured": false,
+      "confirmed": false,
+      "debunked": false
+    },
+    {
       "id": "scraped-135d3517",
       "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
       "summary": "Call of Duty: Modern Warfare 4 developer Infinity Ward almost decided against including Shipment, one of the franchise's most infamous maps.",
@@ -857,42 +893,6 @@
         "credibility": "trusted"
       },
       "publishedAt": "Tue, 20 Oct 2026 20:16:09 +0000",
-      "classification": "rumour",
-      "confidence": "medium",
-      "pinned": false,
-      "featured": false,
-      "confirmed": false,
-      "debunked": false
-    },
-    {
-      "id": "scraped-267cc8fc",
-      "title": "Modern Warfare 4 Rescues The Reboot Series By Replicating Call of Duty\u2019s Greatest Era",
-      "summary": "Modern Warfare 4's great campaign is a fun rethink of COD's finest hour, turning Modern Warfare 2's iconic moments into exciting new missions.",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/10/20/mw4-1792504471458.jpg",
-      "sourceUrl": "https://www.ign.com/articles/modern-warfare-4-rescues-the-reboot-series-by-replicating-call-of-dutys-greatest-era",
-      "source": {
-        "name": "IGN",
-        "credibility": "trusted"
-      },
-      "publishedAt": "Tue, 20 Oct 2026 15:00:00 +0000",
-      "classification": "rumour",
-      "confidence": "medium",
-      "pinned": false,
-      "featured": false,
-      "confirmed": false,
-      "debunked": false
-    },
-    {
-      "id": "scraped-01b88d65",
-      "title": " Call of Duty: Modern Warfare 4 ",
-      "summary": "Call of Duty: Modern Warfare 4",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/eKik6wJJTBRKDq5MupmJVS-1920-80.jpg",
-      "sourceUrl": "https://www.windowscentral.com/tag/call-of-duty-modern-warfare-4",
-      "source": {
-        "name": "Windows Central",
-        "credibility": "trusted"
-      },
-      "publishedAt": "Tue, 20 Oct 2026 14:47:59 +0000",
       "classification": "rumour",
       "confidence": "medium",
       "pinned": false,
