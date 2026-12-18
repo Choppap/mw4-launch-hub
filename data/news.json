@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "scraped-790f4a55",
+      "title": "Call of Duty: Modern Warfare 4 Is $30 Off for Final Day of Best Buy's Gaming Sale",
+      "summary": "Call of Duty: Modern Warfare 4 leads Best Buy's final day of its 12 Days of Gaming sale with a $30 discount, bringing it down to $40, but that's not all. Save big on The Last of Us Part I, Call of Duty: Black Ops 7, and more as well.",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/10/27/mw4-blog-1793098850013.jpg",
+      "sourceUrl": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-is-30-off-for-final-day-of-best-buys-gaming-sale",
+      "source": {
+        "name": "IGN",
+        "credibility": "trusted"
+      },
+      "publishedAt": "Fri, 18 Dec 2026 15:07:52 +0000",
+      "classification": "rumour",
+      "confidence": "medium",
+      "pinned": false,
+      "featured": false,
+      "confirmed": false,
+      "debunked": false
+    },
+    {
       "id": "scraped-168119e0",
       "title": "Free Play Days \u2013 Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
       "summary": "Gear up for a massive weekend with Free Play Days! NBA 2K27 Standard Edition, Palworld, ARK: Survival Ascended, SLEEP AWAKE, Wildgate, Stellaris: Console Edition, and Thomas &#38; Friends: Wonders of Sodor are available from Thursday, December 17 thr...",
@@ -875,24 +893,6 @@
         "credibility": "official"
       },
       "publishedAt": "Tue, 20 Oct 2026 17:00:00 +0000",
-      "classification": "rumour",
-      "confidence": "medium",
-      "pinned": false,
-      "featured": false,
-      "confirmed": false,
-      "debunked": false
-    },
-    {
-      "id": "scraped-d3475d6a",
-      "title": " I tested MW4\u2019s new DMZ mode, and the experience was way stranger (and better) than expected ",
-      "summary": "We went hands on with the DMZ in Call of Duty: Modern Warfare 4 ahead of its early access launch. Here's our first impressions of the revitalized PvEvP mode.",
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/JJY62HALCFfCzXhqfbDswW-1920-80.png",
-      "sourceUrl": "https://www.windowscentral.com/gaming/call-of-duty/i-went-hands-on-with-modern-warfare-4s-new-dmz-mode-and-it-was-nothing-like-i-expected",
-      "source": {
-        "name": "Windows Central",
-        "credibility": "trusted"
-      },
-      "publishedAt": "Tue, 20 Oct 2026 20:16:09 +0000",
       "classification": "rumour",
       "confidence": "medium",
       "pinned": false,
