@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "scraped-6c369e52",
+      "title": "Today\u2019s Top Deals: AirPods Max 2, COD: Modern Warfare 4, a LEGO Pok\u00e9 Ball, and More ",
+      "summary": "Grab some incredible last-minute gifts at a discount.",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/18/untitled-design-23-1797610617336.png",
+      "sourceUrl": "https://www.ign.com/articles/best-deals-for-december-18-2026",
+      "source": {
+        "name": "IGN",
+        "credibility": "trusted"
+      },
+      "publishedAt": "Fri, 18 Dec 2026 18:40:00 +0000",
+      "classification": "rumour",
+      "confidence": "medium",
+      "pinned": false,
+      "featured": false,
+      "confirmed": false,
+      "debunked": false
+    },
+    {
       "id": "scraped-790f4a55",
       "title": "Call of Duty: Modern Warfare 4 Is $30 Off for Final Day of Best Buy's Gaming Sale",
       "summary": "Call of Duty: Modern Warfare 4 leads Best Buy's final day of its 12 Days of Gaming sale with a $30 discount, bringing it down to $40, but that's not all. Save big on The Last of Us Part I, Call of Duty: Black Ops 7, and more as well.",
@@ -875,24 +893,6 @@
         "credibility": "official"
       },
       "publishedAt": "Tue, 20 Oct 2026 18:21:52 +0000",
-      "classification": "rumour",
-      "confidence": "medium",
-      "pinned": false,
-      "featured": false,
-      "confirmed": false,
-      "debunked": false
-    },
-    {
-      "id": "scraped-4dcb69fd",
-      "title": "Call of Duty: Modern Warfare 4 \u2013 How to Get Started as an Operator in DMZ",
-      "summary": "Plan Your Next Visit to Hajin Check out the interactive Hajin DMZ Tac Map on Call of Duty Blog Call of Duty: Modern Warfare 4\u2019s new DMZ mode is here! Following the release of Campaign Early Access last week, Modern Warfare 4\u2019s new action extraction m...",
-      "imageUrl": "assets/images/mw4_placeholder_3.png",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/10/20/call-of-duty-modern-warfare-4-how-to-get-started-operator-dmz/",
-      "source": {
-        "name": "Xbox Wire",
-        "credibility": "official"
-      },
-      "publishedAt": "Tue, 20 Oct 2026 17:00:00 +0000",
       "classification": "rumour",
       "confidence": "medium",
       "pinned": false,
