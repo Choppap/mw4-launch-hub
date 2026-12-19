@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "scraped-dec3b478",
+      "title": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
+      "summary": "",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/10/21/codwf4dmz-blogroll-1792622752717.jpg",
+      "sourceUrl": "https://www.ign.com/articles/best-deals-for-december-19-2026",
+      "source": {
+        "name": "IGN",
+        "credibility": "trusted"
+      },
+      "publishedAt": "Sat, 19 Dec 2026 15:17:14 +0000",
+      "classification": "rumour",
+      "confidence": "medium",
+      "pinned": false,
+      "featured": false,
+      "confirmed": false,
+      "debunked": false
+    },
+    {
       "id": "scraped-6c369e52",
       "title": "Today\u2019s Top Deals: AirPods Max 2, COD: Modern Warfare 4, a LEGO Pok\u00e9 Ball, and More ",
       "summary": "Grab some incredible last-minute gifts at a discount.",
@@ -875,24 +893,6 @@
         "credibility": "trusted"
       },
       "publishedAt": "Wed, 21 Oct 2026 09:22:53 +0000",
-      "classification": "rumour",
-      "confidence": "medium",
-      "pinned": false,
-      "featured": false,
-      "confirmed": false,
-      "debunked": false
-    },
-    {
-      "id": "scraped-dfb710bc",
-      "title": "Ready for Launch: Modern Warfare 4 Progression and Prestige",
-      "summary": "The post Ready for Launch: Modern Warfare 4 Progression and Prestige appeared first on XBOX Wire.",
-      "imageUrl": "assets/images/mw4_placeholder_2.png",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/10/20/ready-for-launch-modern-warfare-4-progression-and-prestige/",
-      "source": {
-        "name": "Xbox Wire",
-        "credibility": "official"
-      },
-      "publishedAt": "Tue, 20 Oct 2026 18:21:52 +0000",
       "classification": "rumour",
       "confidence": "medium",
       "pinned": false,
